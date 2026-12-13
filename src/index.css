@@ -1,0 +1,157 @@
+.navbar{
+    /* padding:clamp(0 1.125rem); */
+    display: flex;
+    background-color: lightcyan;
+    align-items:center;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    /* font-size:clamp(large); */
+    justify-content:space-between;
+    width: 100%;
+}
+a{
+  text-decoration: none;
+  padding: 10px;
+  color: green;
+}
+
+.regform{
+  display: flex;
+  padding: 5px;
+  margin:0 auto;
+  width: 50vh;
+  /* height: 75vh; */
+  justify-content: center;
+  align-items: center;
+
+ 
+}
+.fforms{
+  text-align: center;
+  background-color: lightblue;
+  border: 1px solid black;
+  border-radius: 13px;
+}
+.cdiv{
+  display: flex;
+  padding: clamp(20px, 4vw, 40px);
+  margin: 0 auto;
+  height:50vh;
+  border: 1px solid black;
+  background-color: azure;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+
+}
+/* .cdiv h2{
+  font-size: clamp(1.4rem, 2.5vw + 1rem, 2.2rem);
+}
+@media (min-width: 1024px) {
+  .cdiv h2 {
+    font-size: clamp(2.2rem, 4vw + 1rem, 3.5rem);
+  } 
+ } */
+.stable{
+  border:1px solid black;
+  padding: 2px;
+  width:fit-content;
+}
+  /* Base styles */
+ .card {
+  background-color: lightblue;
+  padding: 10px;
+}
+
+
+@media (min-width: 768px) {
+  .card {
+    background-color: lightgreen; 
+    padding: 30px;
+  }
+} 
+
+.btnupd{
+  border-radius: 10px;
+  padding: 5px;
+  width: 10vh;
+  background-color: green;
+  font-weight: bolder;
+}
+
+
+.btnedt{
+  border-radius: 10px;
+  padding: 5px;
+  width:10vh;
+  background-color: blueviolet;
+  font-weight: bolder;
+}
+
+
+.btndel{
+  border-radius: 10px;
+  padding: 5px;
+  width: 10vh;
+  background-color: red; 
+  font-weight: bolder;
+}
+.logform{
+  display: flex;
+  background-color:rgb(213, 236, 243);
+  justify-content: center;
+  height: 75vh;
+  width: 50vh;
+  border-radius: 3pc;
+  align-items: center;
+  border: 2px solid  black;
+  text-align: center;
+  margin: 0 auto;
+  padding: clamp(20px, 4vw, 40px);;
+}
+
+.fbox{
+  border-radius: 20px;
+  padding: 8px;
+  width: 40vh;
+}
+
+.btnlog{
+  border-radius: 10px;
+  padding: 5px;
+  width: 10vh;
+  background-color: green; 
+  font-weight: bolder;
+}
+
+.fdiv{                                                                                                                                      
+  display: flex;
+  padding: 0 20px;
+  margin: auto ;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  width: clamp(90%, 80vw, 420px);
+  
+  
+}
+
+.rbox{
+  border-radius: 10px   ;
+  padding: 2px;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.rbtn{
+  width: 60px;
+  border-radius: 10px;
+  width: 175px;
+  background-color: green;
+}
+/* .css{
+  padding: 20px;
+  border: 2px solid black;
+  margin: 0 auto;
+  width:50px;
+  height:50vh;
+} */
+
